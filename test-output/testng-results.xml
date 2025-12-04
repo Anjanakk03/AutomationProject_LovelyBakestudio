@@ -1,0 +1,160 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="9" passed="9" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-12-02T21:24:07 IST" name="Default suite" finished-at="2025-12-02T21:30:05 IST" duration-ms="357831">
+    <groups>
+    </groups>
+    <test started-at="2025-12-02T21:24:07 IST" name="Default test" finished-at="2025-12-02T21:30:05 IST" duration-ms="357831">
+      <class name="testpkg.TestCls">
+        <test-method is-config="true" signature="extentreport()[pri:0, instance:testpkg.TestCls@74e52ef6]" started-at="2025-12-02T21:24:07 IST" name="extentreport" finished-at="2025-12-02T21:24:08 IST" duration-ms="365" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- extentreport -->
+        <test-method is-config="true" signature="loadurl()[pri:0, instance:testpkg.TestCls@74e52ef6]" started-at="2025-12-02T21:24:08 IST" name="loadurl" finished-at="2025-12-02T21:24:52 IST" duration-ms="44463" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loadurl -->
+        <test-method signature="verify()[pri:0, instance:testpkg.TestCls@74e52ef6]" started-at="2025-12-02T21:24:52 IST" name="verify" finished-at="2025-12-02T21:24:53 IST" duration-ms="372" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verify -->
+        <test-method is-config="true" signature="browserclose(org.testng.ITestResult)[pri:0, instance:testpkg.TestCls@74e52ef6]" started-at="2025-12-02T21:24:53 IST" name="browserclose" finished-at="2025-12-02T21:24:53 IST" duration-ms="35" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=verify status=SUCCESS method=TestCls.verify()[pri:0, instance:testpkg.TestCls@74e52ef6] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- browserclose -->
+        <test-method signature="test1()[pri:1, instance:testpkg.TestCls@74e52ef6]" started-at="2025-12-02T21:24:53 IST" name="test1" finished-at="2025-12-02T21:25:24 IST" duration-ms="30982" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- test1 -->
+        <test-method signature="tets2()[pri:2, instance:testpkg.TestCls@74e52ef6]" started-at="2025-12-02T21:25:24 IST" name="tets2" finished-at="2025-12-02T21:25:30 IST" duration-ms="6121" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tets2 -->
+        <test-method is-config="true" signature="browserclose(org.testng.ITestResult)[pri:0, instance:testpkg.TestCls@74e52ef6]" started-at="2025-12-02T21:25:24 IST" name="browserclose" finished-at="2025-12-02T21:25:24 IST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=test1 status=SUCCESS method=TestCls.test1()[pri:1, instance:testpkg.TestCls@74e52ef6] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- browserclose -->
+        <test-method is-config="true" signature="browserclose(org.testng.ITestResult)[pri:0, instance:testpkg.TestCls@74e52ef6]" started-at="2025-12-02T21:25:30 IST" name="browserclose" finished-at="2025-12-02T21:25:30 IST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=tets2 status=SUCCESS method=TestCls.tets2()[pri:2, instance:testpkg.TestCls@74e52ef6] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- browserclose -->
+        <test-method signature="test3()[pri:3, instance:testpkg.TestCls@74e52ef6]" started-at="2025-12-02T21:25:30 IST" name="test3" finished-at="2025-12-02T21:25:30 IST" duration-ms="233" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- test3 -->
+        <test-method is-config="true" signature="browserclose(org.testng.ITestResult)[pri:0, instance:testpkg.TestCls@74e52ef6]" started-at="2025-12-02T21:25:30 IST" name="browserclose" finished-at="2025-12-02T21:25:30 IST" duration-ms="1" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=test3 status=SUCCESS method=TestCls.test3()[pri:3, instance:testpkg.TestCls@74e52ef6] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- browserclose -->
+        <test-method signature="test4()[pri:4, instance:testpkg.TestCls@74e52ef6]" started-at="2025-12-02T21:25:30 IST" name="test4" finished-at="2025-12-02T21:26:15 IST" duration-ms="44911" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- test4 -->
+        <test-method is-config="true" signature="browserclose(org.testng.ITestResult)[pri:0, instance:testpkg.TestCls@74e52ef6]" started-at="2025-12-02T21:26:15 IST" name="browserclose" finished-at="2025-12-02T21:26:15 IST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=test4 status=SUCCESS method=TestCls.test4()[pri:4, instance:testpkg.TestCls@74e52ef6] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- browserclose -->
+        <test-method signature="test5()[pri:5, instance:testpkg.TestCls@74e52ef6]" started-at="2025-12-02T21:26:15 IST" name="test5" finished-at="2025-12-02T21:26:31 IST" duration-ms="16453" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- test5 -->
+        <test-method is-config="true" signature="browserclose(org.testng.ITestResult)[pri:0, instance:testpkg.TestCls@74e52ef6]" started-at="2025-12-02T21:26:31 IST" name="browserclose" finished-at="2025-12-02T21:26:31 IST" duration-ms="4" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=test5 status=SUCCESS method=TestCls.test5()[pri:5, instance:testpkg.TestCls@74e52ef6] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- browserclose -->
+        <test-method signature="aboutus()[pri:6, instance:testpkg.TestCls@74e52ef6]" started-at="2025-12-02T21:26:31 IST" name="aboutus" finished-at="2025-12-02T21:26:41 IST" duration-ms="9219" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- aboutus -->
+        <test-method is-config="true" signature="browserclose(org.testng.ITestResult)[pri:0, instance:testpkg.TestCls@74e52ef6]" started-at="2025-12-02T21:26:41 IST" name="browserclose" finished-at="2025-12-02T21:26:41 IST" duration-ms="3" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=aboutus status=SUCCESS method=TestCls.aboutus()[pri:6, instance:testpkg.TestCls@74e52ef6] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- browserclose -->
+        <test-method signature="window()[pri:7, instance:testpkg.TestCls@74e52ef6]" started-at="2025-12-02T21:26:41 IST" name="window" finished-at="2025-12-02T21:27:08 IST" duration-ms="27709" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- window -->
+        <test-method is-config="true" signature="browserclose(org.testng.ITestResult)[pri:0, instance:testpkg.TestCls@74e52ef6]" started-at="2025-12-02T21:27:08 IST" name="browserclose" finished-at="2025-12-02T21:27:08 IST" duration-ms="5" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=window status=SUCCESS method=TestCls.window()[pri:7, instance:testpkg.TestCls@74e52ef6] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- browserclose -->
+        <test-method signature="Verifylink()[pri:8, instance:testpkg.TestCls@74e52ef6]" started-at="2025-12-02T21:27:08 IST" name="Verifylink" finished-at="2025-12-02T21:30:04 IST" duration-ms="175562" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Verifylink -->
+        <test-method is-config="true" signature="browserclose(org.testng.ITestResult)[pri:0, instance:testpkg.TestCls@74e52ef6]" started-at="2025-12-02T21:30:04 IST" name="browserclose" finished-at="2025-12-02T21:30:04 IST" duration-ms="8" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=Verifylink status=SUCCESS method=TestCls.Verifylink()[pri:8, instance:testpkg.TestCls@74e52ef6] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- browserclose -->
+        <test-method is-config="true" signature="Mustmethod()[pri:0, instance:testpkg.TestCls@74e52ef6]" started-at="2025-12-02T21:30:04 IST" name="Mustmethod" finished-at="2025-12-02T21:30:05 IST" duration-ms="1192" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Mustmethod -->
+      </class> <!-- testpkg.TestCls -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
